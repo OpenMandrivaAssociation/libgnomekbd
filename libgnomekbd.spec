@@ -10,7 +10,7 @@
 Summary:	GNOME keyboard libraries
 Name:		libgnomekbd
 Version:	3.28.1
-Release:	10
+Release:	11
 License:	LGPLv2+
 Group:		System/Libraries
 Url:		https://www.gnome.org/
